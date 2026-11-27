@@ -1,0 +1,102 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background-color: #212121;
+  color: #ffffff;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Helvetica Neue",
+    Arial, sans-serif;
+  text-align: center;
+ /* Matches the screenshot's width; remove if you want it full width */
+  max-width: 457px;
+  min-height: 100vh;
+  padding: 0 8px 16px;
+  margin-inline: auto;
+} 
+
+/* ---------- Title bar ---------- */
+header h1 {
+  margin: 0;
+  padding: 8px 0 4px;
+  font-size: 22px;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+/* ---------- Gray panel ---------- */
+main {
+  background-color: #444444;
+  min-height: 522px;
+  padding: 16px 12px 24px;
+}
+
+main p {
+  margin: 0 0 20px;
+  font-size: 16px;
+  line-height: 1.3;
+}
+
+main h2 {
+  margin: 48px 0 36px;
+  font-size: 48px;
+  font-weight: 400;
+  line-height: 1.1;
+}
+
+/* ---------- Input ---------- */
+.guess-field {
+  display: block;
+  width: 247px;
+  height: 46px;
+  margin: 0 auto 38px;
+  padding: 4px 8px;
+  font-size: 20px;
+  background-color: #ffffff;
+  color: #000000;
+  border: 5px solid #6b6b6b;
+  border-radius: 0;
+  outline: none;
+}
+
+.guess-field:focus {
+  border-color: #9a9a9a;
+}
+
+/* ---------- Button ---------- */
+.guess-submit {
+  display: block;
+  width: 200px;
+  height: 50px;
+  margin: 0 auto 10px;
+  font-family: inherit;
+  font-size: 20px;
+  color: #fff;
+  background-color: #000000;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.guess-submit:hover {
+  background-color: #000000;
+}
+
+/* ---------- Info lines ---------- */
+.info {
+  margin: 0 0 12px;
+  font-size: 16px;
+}
+
+.guesses {
+  display: inline-block;
+  min-width: 14px;
+  height: 32px;
+  vertical-align: middle;
+  background-color: #777777;
+}
+
+.remaining {
+  margin-left: 4px;
+}
