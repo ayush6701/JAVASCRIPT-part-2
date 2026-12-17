@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>chai aur JS</h1>
+
+    <button id="start">START</button> 
+    <button id="stop">STOP!!</button>
+
+</body>
+<script>
+    // const sayDate = function(e){
+    //     console.log(e, Date.now()); 
+    // }
+    // const interValid = setInterval(sayDate,2000,"hi")
+
+    // clearInterval(interValid)
+
+    document.querySelector("#start").addEventListener("click", function () {
+        const start = function () {
+          console.log("hi", Date.now());
+        };
+        const toStop = setInterval(start, 1000);
+
+        document.querySelector("#stop").addEventListener("click", function () {
+          console.log("stopped");
+          clearInterval(toStop);
+        });
+      });
+    
+// let timer = null;
+
+// document.querySelector("#start").addEventListener("click", function () {
+//   if (timer) return; // already running
+//   timer = setInterval(() => {
+//     console.log("hi", Date.now());
+//   }, 1000);
+// });
+
+// document.querySelector("#stop").addEventListener("click", function () {
+//   clearInterval(timer);
+//   console.log("stopped");
+//   timer = null;
+// });
+</script>
+</html>

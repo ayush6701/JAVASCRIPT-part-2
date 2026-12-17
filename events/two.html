@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>chai aur code</h1>
+    <button id="stop">STOP</button>
+</body>
+<script>
+    
+    // setTimeout(function(){
+    //     console.log("hello !");
+    // }, 3000);
+    
+    
+    // const greet = function(){
+    //     console.log("hello !");
+    // }
+    // setInterval(greet, 3000)
+
+
+    // working with setTimeout by changing the heading.
+
+    // 1. with variable
+
+    // const textChange = function(){
+    //     document.querySelector('h1').innerHTML = 'text changed hehe';
+    //     console.log("text changed");
+    // };
+    // setTimeout(textChange,3000);
+
+    // 2. without variable and using arrow function.
+
+    //  setTimeout(() => {
+    //    document.querySelector('h1').innerHTML = 'text changed hehe';
+    //       console.log("text changed");
+    // }, 3000);
+    
+   
+   
+    const textChanged = function(){
+        document.querySelector('h1').innerHTML = "text changed hehe !"
+    }
+
+    const stopped = setTimeout(textChanged, 3000);
+
+    document.querySelector('#stop').addEventListener('click', function(){
+        clearTimeout(stopped);
+        console.log("stopped");
+    });
+</script>
+</html>
